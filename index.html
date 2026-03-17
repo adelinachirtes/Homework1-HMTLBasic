@@ -6,10 +6,10 @@
     <title>Planets Homework</title>
     <style>
         table, th, td {
-            border: 2px solid black;
-            border-collapse: collapse;
+            border: 1px solid black;
             padding: 4px 8px;
-            text-align: left;
+            border-spacing: 2px;
+
         }
         td b {
             display: block;
@@ -19,15 +19,10 @@
             text-align: center;
         }
         fieldset{
-            width: 400 px;
+            width: 508px;
             margin-top: 20px;
         }
-        .input{
-            margin-bottom: 10px;
-        }
-        label{
-            cursor: pointer;
-        }
+        
     </style>
 
 </head>
@@ -68,13 +63,12 @@
 
             <tr>
                 <th rowspan="4">Jovial planets</th>
-                <th>Gas giants</th>
+                <th rowspan="2">Gas giants</th>
                 <td><b>Jupiter</b></td>
                 <td>1898</td>
                 <td>142,984</td>
             </tr>
             <tr>
-                <th>Gas giants</th>
                 <td><b>Saturn</b></td>
                 <td>568</td>
                 <td>120,536</td>
@@ -102,6 +96,48 @@
 
     </table>
 
+    <form>
+        <fieldset width="400px">
+            <legend>Ask us about planets</legend><br>
+            <div class = "input-group">
+                <label for="name">Full name:</label>
+                <input type="text" id="name" name="name" required>
+            </div><br>
+            <div class = "input-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div><br>
+            <p>Favorite planet:</p>
+            <input type="radio" id="p-mercury" name="planet" value="mercury">
+            <label for="p-mercury">Mercury</label><br>
+            <input type="radio" id="p-venus" name="planet" value="venus">
+            <label for="p-venus">Venus</label><br>
+            <input type="radio" id="p-earth" name="planet" value="earth" checked>
+            <label for="p-earth">Earth</label><br> 
+            <input type="radio" id="p-mars" name="planet" value="mars">
+            <label for="p-mars">Mars</label><br>
+            <input type="radio" id="p-jupiter" name="planet" value="jupiter">
+            <label for="p-jupiter">Jupiter</label><br>
+            <input type="radio" id="p-saturn" name="planet" value="saturn">
+            <label for="p-saturn">Saturn</label><br>
+            <input type="radio" id="p-uranus" name="planet" value="uranus">
+            <label for="p-uranus">Uranus</label><br>
+            <input type="radio" id="p-neptune" name="planet" value="neptune">
+            <label for="p-neptune">Neptune</label><br>
+            <input type="radio" id="p-pluto" name="planet" value="pluto">
+            <label for="p-pluto">Pluto</label><br><br>
+            
+            <div class="input-group">
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">I agree to the <a href="#"> terms and conditions</a></label>
+            </div><br>
+
+            <div>
+                <button type="reset">Reset</button>
+                <button type="submit">Ask away</button>
+            </div>
+        </fieldset>
+    </form>
 
 </body>
 </html>
