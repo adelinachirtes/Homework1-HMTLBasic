@@ -5,99 +5,90 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Planets Homework</title>
     <style>
-        table, th, td {
-            border: 1px solid black;
-            padding: 4px 8px;
-            border-spacing: 2px;
-
+        #wrapper {
+            width: fit-content;
         }
-        td b {
-            display: block;
-            text-align: center;
-        }
-        th{
-            text-align: center;
-        }
-        fieldset{
-            width: 508px;
+        fieldset {
+            width: 100%;
             margin-top: 20px;
+            box-sizing: border-box;
         }
-        
     </style>
 
 </head>
 <body>
     <h1>Planets</h1>
 
-    <table>
-        <thead> 
+    <div id="wrapper">
+    <table border="1">
+        <thead>
             <tr>
-                <th colspan="2"></th>
-                <th>Name</th>
-                <th>Mass(10<sup>24</sup>kg)</th>
-                <th>Diameter (km)</th>
+                <th colspan="2" scope="colgroup"></th>
+                <th scope="col">Name</th>
+                <th scope="col">Mass(10<sup>24</sup>kg)</th>
+                <th scope="col">Diameter (km)</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <th rowspan="4" colspan="2"> Terrestrial Planets</th>
-                <td><b>Mercury</b></td>
+                <th rowspan="4" colspan="2" scope="rowgroup">Terrestrial planets</th>
+                <th scope="row">Mercury</th>
                 <td>0.330</td>
                 <td>4,879</td>
             </tr>
             <tr>
-                <td><b>Venus</b></td>
+                <th scope="row">Venus</th>
                 <td>4.87</td>
                 <td>12,104</td>
             </tr>
             <tr>
-                <td><b>Earth</b></td>
+                <th scope="row">Earth</th>
                 <td>5.97</td>
                 <td>12,756</td>
             </tr>
             <tr>
-                <td><b>Mars</b></td>
+                <th scope="row">Mars</th>
                 <td>0.642</td>
                 <td>6,792</td>
             </tr>
-
+ 
             <tr>
-                <th rowspan="4">Jovian planets</th>
-                <th rowspan="2">Gas giants</th>
-                <td><b>Jupiter</b></td>
+                <th rowspan="4" scope="rowgroup">Jovian planets</th>
+                <th rowspan="2" scope="rowgroup">Gas giants</th>
+                <th scope="row">Jupiter</th>
                 <td>1898</td>
                 <td>142,984</td>
             </tr>
             <tr>
-                <td><b>Saturn</b></td>
+                <th scope="row">Saturn</th>
                 <td>568</td>
                 <td>120,536</td>
             </tr>
             <tr>
-                <th rowspan="2">Ice giants</th>
-                <td><b>Uranus</b></td>
+                <th rowspan="2" scope="rowgroup">Ice giants</th>
+                <th scope="row">Uranus</th>
                 <td>86.8</td>
                 <td>51,118</td>
             </tr>
             <tr>
-                <td><b>Neptune</b></td>
+                <th scope="row">Neptune</th>
                 <td>102</td>
                 <td>49,528</td>
             </tr>
-
+ 
             <tr>
-                <th colspan="2">Dwarf planets</th>
-                <td><b>Pluto</b></td>
+                <th colspan="2" scope="rowgroup">Dwarf planets</th>
+                <th scope="row">Pluto</th>
                 <td>0.0146</td>
-                <td>2,374</td>
+                <td>2,370</td>
             </tr>
         </tbody>
-
-
+        <tfoot>
+        </tfoot>
     </table>
 
     <form>
-        <fieldset width="400px">
+        <fieldset>
             <legend>Ask us about planets</legend><br>
             <div class = "input-group">
                 <label for="name">Full name:</label>
@@ -106,7 +97,7 @@
             <div class = "input-group">
                 <label for="email">Email:</label>
                 <input type="email" id="email" name="email" required>
-            </div><br>
+            </div>
             <p>Favorite planet:</p>
             <input type="radio" id="p-mercury" name="planet" value="mercury">
             <label for="p-mercury">Mercury</label><br>
@@ -138,6 +129,7 @@
             </div><br>
         </fieldset>
     </form>
+    </div>
 
 </body>
 </html>
